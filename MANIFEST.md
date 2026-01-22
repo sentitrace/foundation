@@ -5,7 +5,7 @@
 **Date:** 2026-01-22  
 **Status:** Draft  
 **Document license:** CC BY 4.0  
-**Canonical URL:** https://github.com/sentitrace/foundation/edit/main/MANIFEST.md
+**Canonical URL:** https://github.com/sentitrace/foundation/main/MANIFEST.md
 **Repository:** https://github.com/sentitrace/foundation  
 
 > **Inspiration (cultural reference):** FOUNDATION is inspired by Isaac Asimov’s *Foundation* and the idea associated with Hari Seldon: preserve humanity’s knowledge against loss and drift.  
@@ -321,6 +321,6 @@ The goal is simple: build a neutral, verifiable, legally sound source layer for 
 
 ## Appendix B — Suggested “How to Cite” 
 
-FOUNDATION Consortium (2026). *FOUNDATION Whitepaper v0.1: An open, verifiable source archive for AI agents.* Version 0.1, 2026-01-22. ([Canonical URL](https://github.com/sentitrace/foundation/edit/main/MANIFEST.md)) .
+FOUNDATION Consortium (2026). *FOUNDATION Whitepaper v0.1: An open, verifiable source archive for AI agents.* Version 0.1, 2026-01-22. ([Canonical URL](https://github.com/sentitrace/foundation/main/MANIFEST.md)) .
 
 ---
