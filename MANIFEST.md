@@ -326,6 +326,6 @@ The goal is simple: build a neutral, verifiable, legally sound source layer for 
 
 ## Appendix B — Suggested “How to Cite” 
 
-FOUNDATION Consortium (2026). *FOUNDATION Whitepaper v0.1: An open, verifiable source archive for AI agents.* Version 0.1, 2026-01-22. https://raw.githubusercontent.com/sentitrace/foundation/refs/heads/main/MANIFEST.md
+*FOUNDATION Whitepaper v0.1: An open, verifiable source archive for AI agents.* Version 0.1, 2026-01-22. https://raw.githubusercontent.com/sentitrace/foundation/refs/heads/main/MANIFEST.md
 
 ---
